@@ -1,5 +1,3 @@
----
-
 ## Parte 4: ¿Cómo funciona esta App?
 
 Para que el código no sea un desorden, usamos **MVC**, que divide el trabajo en tres partes:
@@ -42,5 +40,3 @@ Para que el código no sea un desorden, usamos **MVC**, que divide el trabajo en
        | CLIENT / BROWSER |
        +------------------+
 ```
-
----
